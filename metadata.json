@@ -1,0 +1,6 @@
+{
+  "name": "RunwayLedger",
+  "description": "Interactive startup runway, burn rate, hiring plan, and SaaS unit-economics calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
